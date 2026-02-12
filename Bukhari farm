@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhukhari Farm - Fresh Cow Products</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #4CAF50; color: white; text-align: center; padding: 20px; }
+        nav { background-color: #333; overflow: hidden; }
+        nav a { float: left; display: block; color: white; text-align: center; padding: 14px 16px; text-decoration: none; }
+        nav a:hover { background-color: #ddd; color: black; }
+        section { padding: 20px; margin: 20px; background-color: white; border-radius: 8px; }
+        footer { text-align: center; padding: 10px; background-color: #333; color: white; }
+        .gallery img { width: 100%; max-width: 300px; margin: 10px; }
+        @media (max-width: 600px) { nav a { float: none; width: 100%; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Bhukhari Farm</h1>
+        <p>Your source for fresh, organic cow products.</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section id="home">
+        <h2>Home</h2>
+        <p>At Bhukhari Farm, we raise happy cows in a sustainable environment. Enjoy our high-quality milk, cheese, and more!</p>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Bhukhari Farm has been family-owned for generations. We prioritize animal welfare and eco-friendly practices.</p>
+    </section>
+    <section id="products">
+        <h2>Products</h2>
+        <ul>
+            <li>Fresh Milk - $5/gallon</li>
+            <li>Organic Cheese - $10/block</li>
+            <li>Yogurt - $4/pack</li>
+        </ul>
+    </section>
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200?text=Cow+1" alt="Cow in pasture">
+            <img src="https://via.placeholder.com/300x200?text=Farm+View" alt="Farm landscape">
+            <img src="https://via.placeholder.com/300x200?text=Products" alt="Milk and cheese">
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: info@bhukharifarm.com</p>
+        <p>Phone: (123) 456-7890</p>
+        <p>Address: 123 Farm Lane, Countryside, USA</p>
+        <form id="contactForm">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message"></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 Bhukhari Farm. All rights reserved.</p>
+    </footer>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We\'ll get back to you soon.');
+        });
+    </script>
+</body>
+</html>
